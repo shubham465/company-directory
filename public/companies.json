@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Nimbus Tech",
+    "location": "Bengaluru, India",
+    "industry": "Software",
+    "employees": 1200,
+    "revenue_mn": 45
+  },
+  {
+    "id": 2,
+    "name": "GreenFoods",
+    "location": "Pune, India",
+    "industry": "Food & Beverage",
+    "employees": 220,
+    "revenue_mn": 12
+  },
+  {
+    "id": 3,
+    "name": "AquaSystems",
+    "location": "Mumbai, India",
+    "industry": "Water Solutions",
+    "employees": 60,
+    "revenue_mn": 3.5
+  },
+  {
+    "id": 4,
+    "name": "Skyline Finance",
+    "location": "Delhi, India",
+    "industry": "Finance",
+    "employees": 430,
+    "revenue_mn": 95
+  },
+  {
+    "id": 5,
+    "name": "Medix Labs",
+    "location": "Hyderabad, India",
+    "industry": "Healthcare",
+    "employees": 150,
+    "revenue_mn": 20
+  },
+  {
+    "id": 6,
+    "name": "BrightBuild",
+    "location": "Chennai, India",
+    "industry": "Construction",
+    "employees": 800,
+    "revenue_mn": 60
+  },
+  {
+    "id": 7,
+    "name": "EduNext",
+    "location": "Bengaluru, India",
+    "industry": "Education",
+    "employees": 90,
+    "revenue_mn": 4
+  },
+  {
+    "id": 8,
+    "name": "AutoVerse",
+    "location": "Pune, India",
+    "industry": "Automotive",
+    "employees": 1400,
+    "revenue_mn": 200
+  },
+  {
+    "id": 9,
+    "name": "Solaris Energy",
+    "location": "Jaipur, India",
+    "industry": "Energy",
+    "employees": 300,
+    "revenue_mn": 28
+  },
+  {
+    "id": 10,
+    "name": "CloudWave",
+    "location": "Bengaluru, India",
+    "industry": "Cloud Services",
+    "employees": 520,
+    "revenue_mn": 150
+  }
+]
